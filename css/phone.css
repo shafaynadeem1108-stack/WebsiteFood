@@ -1,0 +1,77 @@
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+#navbar{
+    flex-direction: column;
+    width: 100%;
+}
+
+#navbar ul li a{
+    font-size: 1rem;
+    padding: 5px 15px;
+    padding-bottom: 5px;
+}
+
+/* #home{
+    height: 280px;
+    padding: 3px 28px;
+} */
+
+#home {
+    min-height: 471px;
+    height: auto;
+    padding: 190px 28px 40px;
+    box-sizing: border-box;
+}
+
+#home::before{
+    /* height: 480px; */
+    height: 100%;
+}
+
+#home p{
+    font-size: 13px;
+}
+
+#services{
+    flex-direction: column;
+}
+
+#services .box{
+    padding: 15px;
+    margin: 10px 0px;
+}
+
+#services .box img{
+    height: 116px;
+}
+
+#clientsid{
+    flex-wrap: wrap;
+}
+
+#clientsid img{
+    width: 124px;
+    padding: 2px 6px;
+    height: auto;
+}
+
+.h-primary{
+    font-size: 26px;
+}
+
+.btn{
+    font-size: 13px;
+    padding: 4px 8px;
+}
+
+.button , .buttonReset{
+    padding: 10px 0px;
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+}

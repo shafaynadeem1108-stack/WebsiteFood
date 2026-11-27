@@ -1,0 +1,274 @@
+/* CSS Reset */
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* CSS variables */
+:root {
+    --navbar-height: 100px;
+}
+
+.hero {
+    background: url('../bg1.png') no-repeat center center/cover;
+}
+
+#navbar {
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: var(--navbar-height);
+    z-index: 1000;
+}
+
+#logo {
+    margin: 2px 22px;
+}
+
+#logo img {
+    margin: 8px -11px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+#navbar ul {
+    display: flex;
+    font-family: tahoma;
+    font-weight: bold;
+}
+
+#navbar::before {
+    content: "";
+    background-color: #3E2723;;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: .4;
+}
+
+#navbar ul li {
+    list-style: none;
+    font-size: 1.5rem;
+}
+
+#navbar ul li a {
+    color: #FFF3D6;
+    padding: 5px 23px;
+    display: block;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: bolder;
+    text-shadow: 2px 2px 5px black;
+}
+
+#navbar ul li a:hover {
+    color: white;
+    background-color: #C62828;
+}
+
+#home {
+    display: flex;
+    flex-direction: column;
+    padding: calc(var(--navbar-height) + 20px) 200px 3px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 400px;
+    box-sizing: border-box;
+}
+
+#home::before{
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 642px;
+    width: 100%;
+    z-index: -1;
+    opacity: 1;
+}
+
+#home h1{
+    color: #FFF3D6;
+    text-align: center;
+    font-family: tahoma;
+    text-shadow: 2px 2px 5px black;
+}
+
+#home p{
+    color: #FFF3D6;
+    text-align: center;
+    font-size: 1.2rem;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 5px black;
+}
+
+#services{
+    margin: 30px;
+    display: flex;
+}
+
+#services .box{
+    border: 4px solid brown;
+    padding: 34px;
+    margin: 10px 15px;
+    border-radius: 30px;
+    background-color: rgb(236, 235, 235);
+}
+
+#services .box img{
+    height: 156px;
+    margin: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+#services .box p{
+    font-size: 1.2rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.h-primary{
+    font-size: 2.5rem;
+    padding: 12px;
+    font-family: tahoma;
+    font-weight: bold;
+}
+
+.h-secondary{
+    font-family: tahoma;
+    font-size: 2rem;
+    padding: 12px;
+    font-weight: bold;
+}
+
+.btn{
+    padding: 5px 10px;
+    margin: 12px;
+    border: 2px solid rgb(212, 88, 40);
+    background-color: lightsalmon;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.center{
+    text-align: center;
+}
+
+/* Clients Section */
+#client{
+    position: relative;
+}
+
+#client::before{
+    content: "";
+    position: absolute;
+    background: url('../bg.png') no-repeat center center/cover;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: .5;
+}
+
+#clientsid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#clientsid img{
+    height: 184px;
+    opacity: 1;
+}
+
+.clientitem{
+    padding: 0px 3px;
+}
+
+/* Contact section */
+#contact{
+    position: relative;
+}
+
+#contact::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: .7;
+    background: url('../contact.png') no-repeat center center/cover;
+}
+
+#contactbox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 34px;
+}
+
+#contactbox form{
+    width: 40%;
+}
+
+#contactbox label{
+    font-size: 1.3rem;
+    font-family: tahoma;
+}
+
+#contactbox input,
+#contactbox textarea{
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    border: 2px solid black;
+    background-color: lightgrey;
+}
+
+form{
+    margin-top: 20px;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    padding: 9px 20px;
+}
+
+.button{
+    padding: 10px 162px;
+    margin: 12px;
+    border: 2px solid #066228;
+    background-color: #16A34A;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: tahoma;
+    width: 100%;
+}
+
+.buttonReset{
+    padding: 10px 162px;
+    margin: 12px;
+    border: 2px solid #4b4e55;
+    background-color: #6B7280;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: tahoma;
+    width: 100%;
+}
